@@ -1,0 +1,55 @@
+body{
+    background-color: rgb(66, 66, 66);
+}
+
+#colors{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: center;
+    height: 150px;
+    gap: 50px;
+}
+
+#colors button{
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s ease;
+    border: none;
+}
+
+#colors button:hover{
+    background-color: rgb(32, 32, 32);
+    color: white;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(225, 0, 255);
+}
+
+.hidden {
+    display: none;
+}
+
+.container button{
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+}
+
+.counter {
+    font-size: 48px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
